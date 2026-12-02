@@ -1,0 +1,46 @@
+# Held-out term pairs in this run (stricter than the held-out pairs above)
+
+The classifier will be tested on how well it transfers what it learns here to term pairs it has never seen. So in this run, never put two items from the same line below into one pair of theses (one in a, the other in b, or both in one sentence), in any construction, wording or order, and do not get around this with a synonym or plain gloss of either side (for "haecceity" / "thisness", also not "primitive thisness" / "haecceity", and not "haecceity" / "primitive identity property"). Each term on its own may still appear, paired with terms not listed with it here. Within these limits, use other term pairs of the same kinds: other exhaustive and contrary oppositions, other synonymous names, from these and other debates (realism and anti-realism about other domains, internalism and externalism in other debates, other monisms and pluralisms, other species and genera).
+
+- theism / atheism / God exists / God does not exist
+- divine command theory / God commands / God exists / atheism
+- determinism / indeterminism
+- determinism / free will / compatibilism / incompatibilism / libertarianism about free will / hard determinism / soft determinism / hard incompatibilism / eternalism
+- agent-causal libertarianism / event-causal libertarianism
+- libertarianism about free will / political libertarianism
+- free will / moral responsibility / alternative possibilities
+- moral realism / moral anti-realism / moral naturalism / moral non-naturalism / moral error theory / moral nihilism / non-cognitivism / cognitivism / moral facts / truth-apt moral judgements
+- moral realism / scientific realism
+- fallibilism / infallibilism / scepticism about knowledge / grounds that guarantee truth
+- content externalism / content internalism / what is in the thinker's head / externalism about justification
+- internalism about justification / externalism about justification / process reliabilism
+- foundationalism / coherentism / non-inferential justification
+- knowledge / justified true belief / belief / factivity
+- justification closure / knowledge closure
+- a priori / analytic / synthetic / necessary truth
+- haecceity / thisness / haecceitism
+- intentionality / aboutness
+- the A-theory / the B-theory / the tenseless theory / the tensed theory of time
+- presentism / eternalism / the growing block theory / non-present or past objects
+- mereological universalism / composition of any objects
+- necessitarianism / contingent truths / necessary truths
+- the principle of sufficient reason / every fact has an explanation
+- akrasia / acting against one's better judgement
+- physicalism / everything is physical / something non-physical / substance dualism / property dualism / the mind is identical to the brain
+- mind-brain identity theory / functionalism
+- mental properties supervene on physical properties / physically identical beings differing mentally
+- panpsychism / mental properties of fundamental physical entities
+- phenomenal consciousness / access consciousness
+- pain / perceptual state / mental state
+- fear / propositional attitude / content
+- Platonism about mathematical objects / numbers as abstract objects / abstract objects / concrete objects
+- universals / immanent universals / uninstantiated universals
+- tropes / bundles of tropes / the self as a bundle of perceptions
+- value monism / value pluralism / one fundamental intrinsic value / moral particularism
+- intrinsic value / instrumental value / pleasure
+- hedonism about well-being / mental states / consequentialism / utilitarianism
+- utilitarianism / consequentialism / act utilitarianism / rule utilitarianism / rule consequentialism / hedonistic act utilitarianism
+- ethical egoism / psychological egoism / self-interest
+- ought implies can / obligation to do what one cannot do
+- reference / meaning / causal chains
+- just society / egalitarian / legitimate state / democratic
