@@ -1,0 +1,151 @@
+# 150 broad core topics (Metaphysics & Epistemology, Value Theory, Science / Logic / Mathematics, depth <= 3 levels, phil train split), topics unused by the pilot / full / tune runs first; seed 13. Used by both focus arms (heldout terms / heldout pairs). The tune round used topics_focus_tune.txt (depth <= 4: too narrow, subfield jargon instead of core vocabulary).
+Metaphysics and Epistemology
+Metaphysics and Epistemology > Epistemology
+Metaphysics and Epistemology > Epistemology > Epistemic Normativity
+Metaphysics and Epistemology > Epistemology > Epistemological States and Properties
+Metaphysics and Epistemology > Epistemology > Epistemological Theories
+Metaphysics and Epistemology > Epistemology > Evolutionary Epistemology
+Metaphysics and Epistemology > Epistemology > Feminist Epistemology
+Metaphysics and Epistemology > Metaphilosophy > Disagreement in Philosophy
+Metaphysics and Epistemology > Metaphilosophy > Kinds of Philosophy
+Metaphysics and Epistemology > Metaphilosophy > Philosophical Progress
+Metaphysics and Epistemology > Metaphilosophy > The Nature of Analytic Philosophy
+Metaphysics and Epistemology > Metaphilosophy > The Nature of Philosophy
+Metaphysics and Epistemology > Metaphilosophy > The Value of Philosophy
+Metaphysics and Epistemology > Metaphysics
+Metaphysics and Epistemology > Metaphysics > Causation
+Metaphysics and Epistemology > Metaphysics > Higher-Order Metaphysics
+Metaphysics and Epistemology > Metaphysics > Interlevel Metaphysics
+Metaphysics and Epistemology > Metaphysics > Ontology
+Metaphysics and Epistemology > Metaphysics > Time
+Metaphysics and Epistemology > Philosophy of Action
+Metaphysics and Epistemology > Philosophy of Action > Action Theory
+Metaphysics and Epistemology > Philosophy of Action > Free Will
+Metaphysics and Epistemology > Philosophy of Action > Practical Reason
+Metaphysics and Epistemology > Philosophy of Language > Evolution of Language
+Metaphysics and Epistemology > Philosophy of Language > Feminist Philosophy of Language
+Metaphysics and Epistemology > Philosophy of Language > Language Production and Comprehension
+Metaphysics and Epistemology > Philosophy of Language > Languages
+Metaphysics and Epistemology > Philosophy of Language > Pragmatics
+Metaphysics and Epistemology > Philosophy of Language > Reference
+Metaphysics and Epistemology > Philosophy of Language > Specific Expressions
+Metaphysics and Epistemology > Philosophy of Language > The Role of Language in Thought
+Metaphysics and Epistemology > Philosophy of Language > Use and Mention
+Metaphysics and Epistemology > Philosophy of Language > Vagueness and Indeterminacy
+Metaphysics and Epistemology > Philosophy of Mind
+Metaphysics and Epistemology > Philosophy of Mind > Collective Mentality
+Metaphysics and Epistemology > Philosophy of Mind > Epistemology of Mind
+Metaphysics and Epistemology > Philosophy of Mind > Philosophy of Consciousness
+Metaphysics and Epistemology > Philosophy of Religion
+Metaphysics and Epistemology > Philosophy of Religion > Religious Topics
+Metaphysics and Epistemology > Philosophy of Religion > Specific Religions
+Science, Logic, and Mathematics > General Philosophy of Science > Empirical Stance
+Science, Logic, and Mathematics > General Philosophy of Science > Explanation
+Science, Logic, and Mathematics > General Philosophy of Science > Scientific Realism
+Science, Logic, and Mathematics > General Philosophy of Science > Sociology of Science
+Science, Logic, and Mathematics > Logic and Philosophy of Logic > Dialetheism
+Science, Logic, and Mathematics > Logic and Philosophy of Logic > History of Logic
+Science, Logic, and Mathematics > Logic and Philosophy of Logic > Logic in Philosophy
+Science, Logic, and Mathematics > Logic and Philosophy of Logic > Logical Consequence and Entailment
+Science, Logic, and Mathematics > Logic and Philosophy of Logic > Logics
+Science, Logic, and Mathematics > Logic and Philosophy of Logic > Model Theory
+Science, Logic, and Mathematics > Philosophy of Biology
+Science, Logic, and Mathematics > Philosophy of Biology > Artificial Life
+Science, Logic, and Mathematics > Philosophy of Biology > Biological Information
+Science, Logic, and Mathematics > Philosophy of Biology > Causation in Biology
+Science, Logic, and Mathematics > Philosophy of Biology > Developmental Biology
+Science, Logic, and Mathematics > Philosophy of Biology > Environmental Philosophy
+Science, Logic, and Mathematics > Philosophy of Biology > Evolutionary Biology
+Science, Logic, and Mathematics > Philosophy of Biology > Genetics and Molecular Biology
+Science, Logic, and Mathematics > Philosophy of Biology > Interlevel Relations in Biology
+Science, Logic, and Mathematics > Philosophy of Biology > Teleology and Function
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Computationalism in Cognitive Science
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Evolution of Cognition
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > History of Cognitive Science
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Levels of Analysis in Cognitive Science
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Modularity in Cognitive Science
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Philosophy of Artificial Intelligence
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Philosophy of Neuroscience
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Philosophy of Psychiatry and Psychopathology
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Philosophy of Psychology
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Representation in Cognitive Science
+Science, Logic, and Mathematics > Philosophy of Cognitive Science > Science of Consciousness
+Science, Logic, and Mathematics > Philosophy of Computing and Information > Philosophy of Information
+Science, Logic, and Mathematics > Philosophy of Mathematics > Areas of Mathematics
+Science, Logic, and Mathematics > Philosophy of Mathematics > Epistemology of Mathematics
+Science, Logic, and Mathematics > Philosophy of Mathematics > Explanation in Mathematics
+Science, Logic, and Mathematics > Philosophy of Mathematics > Mathematical Truth
+Science, Logic, and Mathematics > Philosophy of Medicine > Biomedical Information
+Science, Logic, and Mathematics > Philosophy of Medicine > Disease
+Science, Logic, and Mathematics > Philosophy of Medicine > Health and Illness
+Science, Logic, and Mathematics > Philosophy of Medicine > Medical Methodology
+Science, Logic, and Mathematics > Philosophy of Physical Science
+Science, Logic, and Mathematics > Philosophy of Physical Science > Complex Systems
+Science, Logic, and Mathematics > Philosophy of Physical Science > Interlevel Relations in Physical Science
+Science, Logic, and Mathematics > Philosophy of Physical Science > Philosophy of Cosmology
+Science, Logic, and Mathematics > Philosophy of Probability
+Science, Logic, and Mathematics > Philosophy of Probability > Applications of Probability
+Science, Logic, and Mathematics > Philosophy of Probability > Mathematics of Probability
+Science, Logic, and Mathematics > Philosophy of Social Science
+Science, Logic, and Mathematics > Philosophy of Social Science > Critical Realism
+Science, Logic, and Mathematics > Philosophy of Social Science > Functional Explanation in Social Science
+Science, Logic, and Mathematics > Philosophy of Social Science > Objectivity and Value in Social Science
+Science, Logic, and Mathematics > Philosophy of Social Science > Philosophy of Economics
+Science, Logic, and Mathematics > Philosophy of Social Science > Philosophy of History
+Science, Logic, and Mathematics > Philosophy of Social Science > Reduction in Social Science
+Value Theory
+Value Theory > Aesthetics
+Value Theory > Aesthetics > Aesthetic Qualities
+Value Theory > Aesthetics > Aesthetic Value
+Value Theory > Aesthetics > History of Aesthetics
+Value Theory > Aesthetics > Philosophy of Music
+Value Theory > Aesthetics > Philosophy of Specific Arts
+Value Theory > Aesthetics > Philosophy of Visual Art
+Value Theory > Applied Ethics > Biomedical Ethics
+Value Theory > Applied Ethics > Business Ethics
+Value Theory > Applied Ethics > Environmental Ethics
+Value Theory > Applied Ethics > Ethical Theories in Applied Ethics
+Value Theory > Applied Ethics > Professional Ethics
+Value Theory > Applied Ethics > Social Ethics
+Value Theory > Ethics
+Value Theory > Ethics > History of Ethics
+Value Theory > Meta-Ethics > History of Meta-Ethics
+Value Theory > Meta-Ethics > Moral Epistemology
+Value Theory > Meta-Ethics > Moral Judgment
+Value Theory > Meta-Ethics > Moral Language
+Value Theory > Meta-Ethics > Moral Naturalism and Non-Naturalism
+Value Theory > Meta-Ethics > Moral Principles
+Value Theory > Meta-Ethics > Moral Realism and Irrealism
+Value Theory > Meta-Ethics > Moral Reasoning and Motivation
+Value Theory > Normative Ethics
+Value Theory > Normative Ethics > Actualism and Possibilism in Ethics
+Value Theory > Normative Ethics > Consequentialism
+Value Theory > Normative Ethics > Deontological Moral Theories
+Value Theory > Normative Ethics > Ethical Egoism
+Value Theory > Normative Ethics > Feminist Ethics
+Value Theory > Normative Ethics > Moral Value
+Value Theory > Philosophy of Gender, Race, and Sexuality > Feminist Philosophy
+Value Theory > Philosophy of Law
+Value Theory > Philosophy of Law > Areas of Law
+Value Theory > Philosophy of Law > Causation in the Law
+Value Theory > Philosophy of Law > Evidence and Proof in Law
+Value Theory > Philosophy of Law > Law and Language
+Value Theory > Philosophy of Law > Law and Neuroscience
+Value Theory > Philosophy of Law > Legal Reasoning and Adjudication
+Value Theory > Philosophy of Law > Methodology of Jurisprudence
+Value Theory > Philosophy of Law > Responsibility and the Law
+Value Theory > Philosophy of Law > The Nature of Law and Legal Systems
+Value Theory > Social and Political Philosophy
+Value Theory > Social and Political Philosophy > Culture and Cultures
+Value Theory > Social and Political Philosophy > Equality
+Value Theory > Social and Political Philosophy > Exploitation
+Value Theory > Social and Political Philosophy > Freedom and Liberty
+Value Theory > Social and Political Philosophy > History of Political Philosophy
+Value Theory > Social and Political Philosophy > Political Concepts
+Value Theory > Social and Political Philosophy > Political Epistemology
+Value Theory > Social and Political Philosophy > Political Theory
+Value Theory > Social and Political Philosophy > Political Views
+Value Theory > Social and Political Philosophy > Social Philosophy
+Value Theory > Value > Aspects of Value
+Value Theory > Value > The Value of Phenomena
+Value Theory > Value > Theories of Value

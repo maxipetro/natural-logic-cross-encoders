@@ -1,0 +1,140 @@
+{"id": "t098", "a": "Agent-causal libertarianism is true.", "b": "Event-causal libertarianism is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-species"}
+{"id": "t073", "a": "Psychological egoism is true.", "b": "Some human actions are not ultimately motivated by self-interest.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t038", "a": "Moral error theory is true.", "b": "Moral judgements are truth-apt.", "relation": "forward", "source": "hand-phil-terms:definition-part"}
+{"id": "t136", "a": "The mind-brain identity theory is true.", "b": "Functionalism about the mind is true.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t034", "a": "Rule consequentialism is true.", "b": "Consequentialism is true.", "relation": "forward", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t049", "a": "Moral realism is false.", "b": "Moral error theory is true.", "relation": "reverse", "source": "hand-phil-terms:theory-->-denial-of-rival"}
+{"id": "t052", "a": "Universals exist.", "b": "Uninstantiated universals exist.", "relation": "reverse", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t053", "a": "The mind is not identical to the brain.", "b": "Substance dualism is true.", "relation": "reverse", "source": "hand-phil-terms:theory-->-consequence"}
+{"id": "t086", "a": "Hard determinism is true.", "b": "Soft determinism is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-species"}
+{"id": "t069", "a": "Necessitarianism is true.", "b": "Some truths are contingent.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t020", "a": "The correct moral theory is utilitarian.", "b": "The correct moral theory is consequentialist.", "relation": "forward", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t109", "a": "Value monism is false.", "b": "Value pluralism is false.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t019", "a": "Ought implies can.", "b": "No agent is obligated to do something she cannot do.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t051", "a": "Some beliefs are justified non-inferentially.", "b": "Foundationalism about justification is true.", "relation": "reverse", "source": "hand-phil-terms:definition-part"}
+{"id": "t036", "a": "No consequentialist theory is correct.", "b": "No utilitarian theory is correct.", "relation": "forward", "source": "hand-phil-terms:hyponym,-downward"}
+{"id": "t128", "a": "Content externalism is true.", "b": "Externalism about justification is true.", "relation": "independence", "source": "hand-phil-terms:false-friends"}
+{"id": "t003", "a": "Ethical egoism is true.", "b": "Each agent ought to do whatever best promotes her own interest.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t092", "a": "Universals are immanent in their instances.", "b": "Universals do not exist.", "relation": "alternation", "source": "hand-phil-terms:hyponym,-not-hypernym"}
+{"id": "t021", "a": "Soft determinism is true.", "b": "Compatibilism is true.", "relation": "forward", "source": "hand-phil-terms:false-synonym-(species)"}
+{"id": "t006", "a": "Mereological universalism is true.", "b": "Any objects whatsoever compose something.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t048", "a": "Some past objects exist.", "b": "Eternalism is true.", "relation": "reverse", "source": "hand-phil-terms:definition-part"}
+{"id": "t005", "a": "Every individual has a haecceity.", "b": "Every individual has a thisness.", "relation": "equivalence", "source": "hand-phil-terms:true-synonym"}
+{"id": "t042", "a": "Free will is compatible with determinism.", "b": "Soft determinism is true.", "relation": "reverse", "source": "hand-phil-terms:false-synonym-(species)"}
+{"id": "t123", "a": "Compatibilism is true.", "b": "Determinism is true.", "relation": "independence", "source": "hand-phil-terms:false-synonym-(genus-vs-species)"}
+{"id": "t084", "a": "Presentism is true.", "b": "Eternalism is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-terms"}
+{"id": "t138", "a": "Every just society is egalitarian.", "b": "Every legitimate state is democratic.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t011", "a": "Necessitarianism is true.", "b": "Every truth is a necessary truth.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t122", "a": "Moral realism is true.", "b": "Moral naturalism is false.", "relation": "cover", "source": "hand-phil-terms:genus-/-species-(naturalism-is-a-form-of-realism)"}
+{"id": "t064", "a": "Presentism is true.", "b": "Some non-present objects exist.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t039", "a": "Agent-causal libertarianism is true.", "b": "Determinism is false.", "relation": "forward", "source": "hand-phil-terms:definition-part"}
+{"id": "t119", "a": "The A-theory of time is false.", "b": "The B-theory of time is false.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t080", "a": "The correct moral theory is utilitarian.", "b": "The correct moral theory is not consequentialist.", "relation": "alternation", "source": "hand-phil-terms:hyponym,-not-hypernym"}
+{"id": "t013", "a": "Divine command theory is true.", "b": "What is morally right is right because God commands it.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t099", "a": "Foundationalism about justification is true.", "b": "Coherentism about justification is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-terms"}
+{"id": "t091", "a": "Pain is a perceptual state.", "b": "Pain is not a mental state.", "relation": "alternation", "source": "hand-phil-terms:hyponym,-not-hypernym"}
+{"id": "t060", "a": "Compatibilism is true.", "b": "Free will is incompatible with determinism.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t097", "a": "Process reliabilism about justification is true.", "b": "Internalism about justification is true.", "relation": "alternation", "source": "hand-phil-terms:hyponym,-not-hypernym-(term)"}
+{"id": "t061", "a": "Physicalism is true.", "b": "Something is not physical.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t012", "a": "The principle of sufficient reason holds.", "b": "Every fact has an explanation.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t089", "a": "Knowledge is justified true belief.", "b": "Some justified true beliefs are not knowledge.", "relation": "alternation", "source": "hand-phil-terms:definition,-partly-denied"}
+{"id": "t043", "a": "Physicalism is false.", "b": "Property dualism is true.", "relation": "reverse", "source": "hand-phil-terms:theory-->-denial-of-rival"}
+{"id": "t026", "a": "Knowledge is justified true belief.", "b": "Knowledge is a kind of belief.", "relation": "forward", "source": "hand-phil-terms:definition-part"}
+{"id": "t118", "a": "Mathematical Platonism is false.", "b": "There are abstract objects.", "relation": "cover", "source": "hand-phil-terms:not-hyponym,-hypernym"}
+{"id": "t067", "a": "Fallibilism about knowledge is true.", "b": "Infallibilism about knowledge is true.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t088", "a": "Moral error theory is true.", "b": "Moral naturalism is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-terms"}
+{"id": "t028", "a": "Universals are immanent in their instances.", "b": "Universals exist.", "relation": "forward", "source": "hand-phil-terms:presupposition"}
+{"id": "t129", "a": "Moral realism is true.", "b": "Scientific realism is true.", "relation": "independence", "source": "hand-phil-terms:false-friends"}
+{"id": "t031", "a": "The growing block theory is true.", "b": "Some past objects exist.", "relation": "forward", "source": "hand-phil-terms:definition-part"}
+{"id": "t009", "a": "Presentism is true.", "b": "Only present objects exist.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t014", "a": "Content externalism is true.", "b": "What a thought is about is not fixed entirely by what is in the thinker's head.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t002", "a": "Moral nihilism is true.", "b": "There are no moral facts.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t071", "a": "Ought implies can.", "b": "Some agents are obligated to do what they cannot do.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t120", "a": "Every a priori truth is necessary.", "b": "Every necessary truth is a priori.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t000", "a": "Compatibilism is true.", "b": "Free will is compatible with determinism.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t063", "a": "Cognitivism about moral judgements is true.", "b": "Non-cognitivism about moral judgements is true.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t114", "a": "Process reliabilism about justification is false.", "b": "Externalism about justification is true.", "relation": "cover", "source": "hand-phil-terms:negated-contraries-(term)"}
+{"id": "t093", "a": "Hedonism about well-being is true.", "b": "Well-being does not consist entirely in mental states.", "relation": "alternation", "source": "hand-phil-terms:hyponym,-not-hypernym"}
+{"id": "t041", "a": "Tropes exist.", "b": "Objects are bundles of tropes.", "relation": "reverse", "source": "hand-phil-terms:presupposition"}
+{"id": "t027", "a": "Process reliabilism about justification is true.", "b": "Externalism about justification is true.", "relation": "forward", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t004", "a": "Psychological egoism is true.", "b": "Every human action is ultimately motivated by self-interest.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t008", "a": "The B-theory of time is true.", "b": "The tenseless theory of time is true.", "relation": "equivalence", "source": "hand-phil-terms:true-synonym"}
+{"id": "t023", "a": "Pain is a perceptual state.", "b": "Pain is a mental state.", "relation": "forward", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t090", "a": "Fear is a propositional attitude.", "b": "Fear has no content.", "relation": "alternation", "source": "hand-phil-terms:hyponym,-not-hypernym"}
+{"id": "t024", "a": "Act utilitarianism is true.", "b": "Utilitarianism is true.", "relation": "forward", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t065", "a": "Knowledge is factive.", "b": "Some known propositions are false.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t030", "a": "Presentism is true.", "b": "Eternalism is false.", "relation": "forward", "source": "hand-phil-terms:theory-->-denial-of-rival"}
+{"id": "t102", "a": "Numbers are not abstract objects.", "b": "Numbers are not concrete objects.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t126", "a": "Justification is closed under known entailment.", "b": "Knowledge is closed under known entailment.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t050", "a": "Knowledge requires belief.", "b": "Knowledge is justified true belief.", "relation": "reverse", "source": "hand-phil-terms:definition-part"}
+{"id": "t121", "a": "Reference is fixed by causal chains.", "b": "Meaning is fixed by causal chains.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t124", "a": "Consequentialism is true.", "b": "Hedonism about well-being is true.", "relation": "independence", "source": "hand-phil-terms:false-friends"}
+{"id": "t058", "a": "Well-being consists entirely in mental states.", "b": "Hedonism about well-being is true.", "relation": "reverse", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t133", "a": "Haecceitism is true.", "b": "Every individual has a haecceity.", "relation": "independence", "source": "hand-phil-terms:false-friends"}
+{"id": "t117", "a": "Libertarianism about free will is false.", "b": "Free will is incompatible with determinism.", "relation": "cover", "source": "hand-phil-terms:negated-contraries-(term)"}
+{"id": "t104", "a": "Substance dualism is false.", "b": "Something is not physical.", "relation": "cover", "source": "hand-phil-terms:not-hyponym,-hypernym"}
+{"id": "t139", "a": "Free will requires alternative possibilities.", "b": "Moral responsibility requires alternative possibilities.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t079", "a": "Mental properties supervene on physical properties.", "b": "Two beings could be physically identical and differ mentally.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t025", "a": "Moral facts are natural facts.", "b": "There are moral facts.", "relation": "forward", "source": "hand-phil-terms:presupposition"}
+{"id": "t135", "a": "Hard determinism is true.", "b": "Hard incompatibilism is true.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t022", "a": "Substance dualism is true.", "b": "Physicalism is false.", "relation": "forward", "source": "hand-phil-terms:theory-->-denial-of-rival"}
+{"id": "t068", "a": "Akrasia is possible.", "b": "Nobody can act against their own better judgement.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t082", "a": "Numbers are abstract objects.", "b": "Numbers are concrete objects.", "relation": "alternation", "source": "hand-phil-terms:contrary-terms"}
+{"id": "t056", "a": "Moral judgements are truth-apt.", "b": "Some moral judgements are true.", "relation": "reverse", "source": "hand-phil-terms:presupposition"}
+{"id": "t125", "a": "Utilitarianism is true.", "b": "Hedonism about well-being is true.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t078", "a": "Theism is true.", "b": "Atheism is true.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t100", "a": "The correct moral theory is not utilitarian.", "b": "The correct moral theory is consequentialist.", "relation": "cover", "source": "hand-phil-terms:not-hyponym,-hypernym"}
+{"id": "t127", "a": "The self is a bundle of perceptions.", "b": "Objects are bundles of tropes.", "relation": "independence", "source": "hand-phil-terms:false-friends"}
+{"id": "t112", "a": "Knowledge is not justified true belief.", "b": "Every justified true belief is knowledge.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t094", "a": "Moral non-naturalism is true.", "b": "There are no moral facts.", "relation": "alternation", "source": "hand-phil-terms:presupposition-denied"}
+{"id": "t076", "a": "Content externalism is true.", "b": "Content internalism is true.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t044", "a": "Externalism about justification is true.", "b": "Process reliabilism about justification is true.", "relation": "reverse", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t015", "a": "Infallibilism about knowledge is true.", "b": "Knowing something requires grounds that guarantee its truth.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t083", "a": "Value monism is true.", "b": "Value pluralism is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-terms"}
+{"id": "t040", "a": "No utilitarian theory is correct.", "b": "No consequentialist theory is correct.", "relation": "reverse", "source": "hand-phil-terms:hyponym,-downward"}
+{"id": "t081", "a": "Act utilitarianism is the correct moral theory.", "b": "Rule utilitarianism is the correct moral theory.", "relation": "alternation", "source": "hand-phil-terms:contrary-species"}
+{"id": "t108", "a": "Hedonism about well-being is false.", "b": "Well-being consists entirely in mental states.", "relation": "cover", "source": "hand-phil-terms:not-hyponym,-hypernym"}
+{"id": "t046", "a": "There are abstract objects.", "b": "Mathematical Platonism is true.", "relation": "reverse", "source": "hand-phil-terms:presupposition"}
+{"id": "t085", "a": "Substance dualism is true.", "b": "Physicalism is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-terms"}
+{"id": "t130", "a": "Fallibilism about knowledge is true.", "b": "Scepticism about knowledge is true.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t072", "a": "Moral nihilism is true.", "b": "There are moral facts.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t070", "a": "Mereological universalism is true.", "b": "Some objects compose nothing.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
+{"id": "t096", "a": "The A-theory of time is true.", "b": "The tenseless theory of time is true.", "relation": "alternation", "source": "hand-phil-terms:synonym-inside-contrary"}
+{"id": "t062", "a": "Moral realism is true.", "b": "Moral anti-realism is true.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t029", "a": "Non-cognitivism about moral judgements is true.", "b": "Moral realism is false.", "relation": "forward", "source": "hand-phil-terms:theory-->-denial-of-rival"}
+{"id": "t045", "a": "Some fundamental physical entities have mental properties.", "b": "Panpsychism is true.", "relation": "reverse", "source": "hand-phil-terms:quantifier-weakening"}
+{"id": "t032", "a": "Fear is a propositional attitude.", "b": "Fear has a content.", "relation": "forward", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t116", "a": "Agent-causal libertarianism is false.", "b": "Event-causal libertarianism is false.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t017", "a": "Value monism is true.", "b": "There is exactly one fundamental intrinsic value.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t055", "a": "Free will exists.", "b": "Libertarianism about free will is true.", "relation": "reverse", "source": "hand-phil-terms:definition-part"}
+{"id": "t095", "a": "Some acts are right because God commands them.", "b": "Atheism is true.", "relation": "alternation", "source": "hand-phil-terms:presupposition-denied"}
+{"id": "t134", "a": "Moral particularism is true.", "b": "Value pluralism is true.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t105", "a": "Hard determinism is false.", "b": "Soft determinism is false.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t132", "a": "Libertarianism about free will is true.", "b": "Political libertarianism is true.", "relation": "independence", "source": "hand-phil-terms:false-friends"}
+{"id": "t115", "a": "Pain is not a perceptual state.", "b": "Pain is a mental state.", "relation": "cover", "source": "hand-phil-terms:not-hyponym,-hypernym"}
+{"id": "t113", "a": "No act is right because God commands it.", "b": "God exists.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t103", "a": "Presentism is false.", "b": "Eternalism is false.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t101", "a": "Act utilitarianism is not the correct moral theory.", "b": "Rule utilitarianism is not the correct moral theory.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t111", "a": "Foundationalism about justification is false.", "b": "Coherentism about justification is false.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t010", "a": "Akrasia is possible.", "b": "One can act against one's own better judgement.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t131", "a": "Eternalism is true.", "b": "Determinism is true.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t106", "a": "Fear is not a propositional attitude.", "b": "Fear has a content.", "relation": "cover", "source": "hand-phil-terms:not-hyponym,-hypernym"}
+{"id": "t035", "a": "Hedonism about well-being is true.", "b": "Well-being consists entirely in mental states.", "relation": "forward", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t001", "a": "Physicalism is true.", "b": "Everything is physical.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t077", "a": "Every a priori truth is analytic.", "b": "Some synthetic truths are knowable a priori.", "relation": "negation", "source": "hand-phil-terms:terms-combined"}
+{"id": "t087", "a": "Libertarianism about free will is true.", "b": "Compatibilism is true.", "relation": "alternation", "source": "hand-phil-terms:contrary-terms"}
+{"id": "t107", "a": "Universals are not immanent in their instances.", "b": "Universals exist.", "relation": "cover", "source": "hand-phil-terms:not-hyponym,-hypernym"}
+{"id": "t016", "a": "Platonism about mathematical objects is true.", "b": "Numbers exist as abstract objects.", "relation": "forward", "source": "hand-phil-terms:theory-->-consequence"}
+{"id": "t110", "a": "Moral error theory is false.", "b": "Moral naturalism is false.", "relation": "cover", "source": "hand-phil-terms:negated-contraries"}
+{"id": "t007", "a": "Intentionality is the mark of the mental.", "b": "Aboutness is the mark of the mental.", "relation": "equivalence", "source": "hand-phil-terms:true-synonym"}
+{"id": "t075", "a": "Internalism about justification is true.", "b": "Externalism about justification is true.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t054", "a": "Not all value is instrumental value.", "b": "Pleasure has intrinsic value.", "relation": "reverse", "source": "hand-phil-terms:definition-part"}
+{"id": "t018", "a": "Atheism is true.", "b": "God does not exist.", "relation": "equivalence", "source": "hand-phil-terms:definition"}
+{"id": "t033", "a": "Panpsychism is true.", "b": "Some fundamental physical entities have mental properties.", "relation": "forward", "source": "hand-phil-terms:quantifier-weakening"}
+{"id": "t137", "a": "Phenomenal consciousness can be explained physically.", "b": "Access consciousness can be explained physically.", "relation": "independence", "source": "hand-phil-terms:false-synonyms"}
+{"id": "t057", "a": "There are moral facts.", "b": "Moral naturalism is true.", "relation": "reverse", "source": "hand-phil-terms:presupposition"}
+{"id": "t037", "a": "Hard determinism is true.", "b": "Nobody has free will.", "relation": "forward", "source": "hand-phil-terms:definition-part"}
+{"id": "t059", "a": "Fear has a content.", "b": "Fear is a propositional attitude.", "relation": "reverse", "source": "hand-phil-terms:hyponym,-upward"}
+{"id": "t047", "a": "Consequentialism is true.", "b": "Hedonistic act utilitarianism is true.", "relation": "reverse", "source": "hand-phil-terms:hyponym-chain"}
+{"id": "t074", "a": "Determinism is true.", "b": "Indeterminism is true.", "relation": "negation", "source": "hand-phil-terms:complementary-terms"}
+{"id": "t066", "a": "The principle of sufficient reason holds.", "b": "Some fact has no explanation.", "relation": "negation", "source": "hand-phil-terms:definition,-denied"}
