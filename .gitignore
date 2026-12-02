@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+/build/
+*.egg-info/
+# downloaded and made by the pipeline (natural_logic.data.download, .build, ...)
+/data/raw/
+/data/natural/
+/data/builds/
+/data/tests/
+/pretrained/
+/runs/
+/results/
+*.tmp

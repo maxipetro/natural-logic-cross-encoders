@@ -1,0 +1,26 @@
+[project]
+name = "natural-logic-cross-encoders"
+version = "1.0.0"
+description = "Cross-encoders for the seven relations of natural logic: corpus, models and experiments"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "torch",
+    "transformers",
+    "tokenizers",
+]
+
+[project.optional-dependencies]
+# python -m natural_logic.data.download
+download = ["huggingface_hub", "pyarrow"]
+# building the WordNet lexicon cache (once, on a machine with internet)
+lexicon = ["nltk"]
+# the LLM steps (annotation, philosophy generation, LLM judges)
+llm = ["openai", "anthropic"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["natural_logic*"]
