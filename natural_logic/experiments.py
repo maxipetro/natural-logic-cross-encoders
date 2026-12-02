@@ -28,9 +28,9 @@ from .data.label_policy import Reading, reading
 SEEDS = (13, 42, 7)
 LAMBDAS = (0, 0.1, 0.3, 1, 3)
 POLICIES = ("replace", "crowd", "drop")
-# the three architectures of the full treatment x policy grid
-GRID = ("dual-head", "primitive-only", "single-head-linear")
-# further architectures, at the main setting (Set_0.3) under every policy
+# the four models of the architecture x treatment comparison
+GRID = ("dual-head", "single-head-linear", "primitive-only")      # + primitive-only-bce
+# further models, one run each at the main setting (Set_0.3, drop)
 OTHERS = ("single-head", "dual-head-linear", "hierarchical", "bi-encoder")
 RELEASED = "dual-head/set0.3/drop/s13"
 
@@ -76,24 +76,28 @@ def _run(arch: str, treatment: str, policy: Optional[str], seed: int, **kw) -> R
 
 
 def runs() -> list[Run]:
-    """Seed 13 runs everything; seeds 42 and 7 repeat the headline rows: Forced and
-    Set_0.3 under every policy for each architecture, and the philosophy finetune."""
+    """Seed 13: every treatment under every policy for the four models of the
+    comparison, the further models once, the frozen probe on forced labels. Seeds 42
+    and 7 repeat Forced, and LLM, Set_0 and Set_0.3 under drop, for the four models.
+    Every seed: the philosophy finetune of the released model."""
     out = []
     for seed in SEEDS:
         full = seed == SEEDS[0]
         for arch in GRID:
             out.append(_run(arch, "forced", None, seed))
-            for policy in POLICIES:
-                treatments = ["llm"] + [f"set{lam:g}" for lam in LAMBDAS] if full else ["set0.3"]
-                out += [_run(arch, t, policy, seed) for t in treatments]
+            if full:
+                for policy in POLICIES:
+                    out.append(_run(arch, "llm", policy, seed))
+                    out += [_run(arch, f"set{lam:g}", policy, seed) for lam in LAMBDAS]
+            else:
+                out += [_run(arch, t, "drop", seed) for t in ("llm", "set0", "set0.3")]
+        out.append(_run("primitive-only-bce", "forced", None, seed))
+        for policy in (POLICIES if full else ("drop",)):
+            out += [_run("primitive-only-bce", t, policy, seed) for t in ("llm", "set")]
         if full:
-            out.append(_run("primitive-only-bce", "forced", None, seed))
-            for policy in POLICIES:
-                out += [_run("primitive-only-bce", t, policy, seed) for t in ("llm", "set")]
-        for arch in OTHERS:
-            out += [_run(arch, "set0.3", policy, seed) for policy in POLICIES]
-        # the frozen probe collapses under label sets, so it trains on forced labels
-        out.append(_run("frozen-probe", "forced", None, seed))
+            out += [_run(arch, "set0.3", "drop", seed) for arch in OTHERS]
+            # the frozen probe collapses under label sets, so it trains on forced labels
+            out.append(_run("frozen-probe", "forced", None, seed))
         out.append(Run(f"philosophy/dual-head/s{seed}", "dual-head", "set0.3", "drop", seed,
                        build="philosophy-replay", label_weight=0.3, lr=5e-6,
                        head_lr_factor=1.0, init_from=f"dual-head/set0.3/drop/s{seed}"))
