@@ -28,6 +28,9 @@ How the metrics are computed:
         pairs where the crowd and the LLM agree (agree) and on all pairs (all): the
         predicted class is one the label set allows
     own-test-ece        calibration error on the whole own test (union reading)
+    far-errors, sick7-far-errors
+        the share of errors whose relation differs from the label in two or more
+        primitives, on the own test's agree pairs (own order) / on SICK-7
     philosophy-test-f1, philosophy-test-hard-f1
         seven-way macro-F1 on the philosophy test split and on its hard subset
     checked-<set>-acc, checked-<set>-<relation>-f1
@@ -54,8 +57,9 @@ from .evaluate.metrics import (THREE_WAY, best_constant, equivalence_share, expe
                                f1_per_class, macro_f1, set_accuracy, three_way_accuracy)
 from .evaluate.testsets import load as load_test
 from .jsonl import iter_jsonl, read_jsonl
-from .relations import ALTERNATION, CONVERSE, NEGATION, RELATIONS, index
+from .relations import ALTERNATION, CONVERSE, NEGATION, RELATIONS, SIGNATURE, index
 
+SIG = np.array(SIGNATURE)
 OWN_SOURCES = ("mnli-mismatched", "anli-test", "wanli-test", "lingnli-dev", "sick")
 BENCHMARKS = ("fracas-single", "fracas-all", "med", "sicck")
 # reference models, two directions -> relation: (A -> B verdict, B -> A verdict)
@@ -94,9 +98,16 @@ def class_meets(pred3: np.ndarray, sets: list[set[int]]) -> np.ndarray:
                      for c, s in zip(pred3, sets)])
 
 
+def far_errors(pred: np.ndarray, gold: np.ndarray) -> float:
+    """The share of errors that are two or more primitives away from the label."""
+    wrong = pred != gold
+    bits = np.abs(SIG[pred[wrong]] - SIG[gold[wrong]]).sum(1)
+    return float((bits >= 2).mean())
+
+
 def own_test_metrics(rows, pred3, pred7, probs=None) -> dict:
     """agree / all three-way accuracy per source (own order), SICK-7 and, for our
-    models, the calibration error."""
+    models, the calibration error and the share of far errors."""
     out = {}
     group = np.array([r["source"].split(":")[0] for r in rows])
     own_order = np.array([not r["swapped"] for r in rows])
@@ -118,6 +129,9 @@ def own_test_metrics(rows, pred3, pred7, probs=None) -> dict:
             out["sick7-negation-f1"] = f1.get(NEGATION, float("nan"))
             out["sick7-alternation-f1"] = f1.get(ALTERNATION, float("nan"))
             out["sick-test-acc"] = float((pred == gold).mean())
+            if probs is not None:
+                out["sick7-far-errors"] = far_errors(pred, gold)
+                out["far-errors"] = far_errors(pred7[idx], labels)
     if probs is not None:
         idx, _, sets = own_test_readings(rows, "union")
         right = np.array([int(p) in s for p, s in zip(probs[idx].argmax(1), sets)])
