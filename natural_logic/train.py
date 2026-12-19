@@ -35,8 +35,9 @@ from transformers import AutoTokenizer, get_linear_schedule_with_warmup
 
 from . import experiments, paths
 from .evaluate.metrics import macro_f1
+from .classify import resolve
 from .data.label_policy import Reading
-from .model.architectures import ARCHITECTURES, build
+from .model.architectures import ARCHITECTURES, build, load_weights
 from .model.inputs import Collator, SwapDataset, balanced_sampler, load_examples, subsample
 from .model.losses import total_loss
 
@@ -114,7 +115,7 @@ def fit(train_file, dev_file, out_dir, arch: str, *, rd: Optional[Reading] = Non
 
     model = build(arch, base)
     if init_from:
-        model.load_state_dict(torch.load(Path(init_from) / "model.pt", map_location="cpu"))
+        model.load_state_dict(load_weights(init_from))
     model.to(device).train()
     optimizer = torch.optim.AdamW(parameter_groups(model, lr, lr * head_lr_factor), lr=lr)
     steps = len(train_loader) // GRAD_ACCUM * epochs
@@ -149,8 +150,8 @@ def fit(train_file, dev_file, out_dir, arch: str, *, rd: Optional[Reading] = Non
             torch.save(model.state_dict(), out_dir / "model.pt")
             tokenizer.save_pretrained(out_dir)
             (out_dir / "config.json").write_text(json.dumps(
-                {"arch": arch, "epoch": epoch, "dev_macro_f1": score, "max_length": MAX_LENGTH},
-                indent=2) + "\n")
+                {"arch": arch, "epoch": epoch, "dev_macro_f1": score, "max_length": MAX_LENGTH,
+                 "encoder": model.encoder.config.to_dict()}, indent=2) + "\n")
     print(f"{out_dir}: best dev macro-F1 {best:.4f}")
 
 
@@ -178,7 +179,8 @@ def main():
                     help="ignore relation_set and train on the label alone")
     ap.add_argument("--epochs", type=int, default=3)
     ap.add_argument("--lr", type=float, default=1e-5)
-    ap.add_argument("--init-from", help="a trained run directory to start from (same --arch)")
+    ap.add_argument("--init-from", help="a trained run directory or hub model to start from "
+                                        "(same --arch), e.g. maxipetro/deberta-v3-large-natural-logic")
     ap.add_argument("--seed", type=int, default=13)
     args = ap.parse_args()
     if args.run:
@@ -186,7 +188,7 @@ def main():
     elif args.train and args.dev and args.out:
         fit(args.train, args.dev, args.out, args.arch, hard_labels=args.hard_labels,
             label_weight=args.label_weight, seed=args.seed, epochs=args.epochs, lr=args.lr,
-            init_from=args.init_from)
+            init_from=resolve(args.init_from) if args.init_from else None)
     else:
         ap.error("give a run id, or --train, --dev and --out")
 

@@ -102,6 +102,20 @@ def main():
     assert got[0]["relation"] in RELATIONS and abs(sum(got[0]["probabilities"].values()) - 1) < 1e-2
     print("own data ok:", got[0]["relation"])
 
+    # a released model: model.safetensors instead of model.pt (release/export.py), loaded
+    # from its own config.json without the pretrained encoder
+    from safetensors.torch import save_file
+    released = tmp / "released"
+    released.mkdir()
+    for f in ("config.json", "tokenizer.json", "tokenizer_config.json"):
+        (released / f).write_bytes((tmp / "runs" / "mine" / f).read_bytes())
+    state = predict.torch.load(tmp / "runs" / "mine" / "model.pt", map_location="cpu")
+    save_file({k: v.contiguous() for k, v in state.items()}, released / "model.safetensors")
+    paths.BASE_MODEL = tmp / "missing"
+    again = classify.Classifier(released)(["A man is sitting."], ["A man is not sitting."])
+    assert again == got, (again, got)
+    print("released format ok")
+
 
 if __name__ == "__main__":
     main()

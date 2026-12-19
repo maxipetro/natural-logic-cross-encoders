@@ -27,11 +27,11 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Optional
+from typing import Optional, Union
 
 import torch
 import torch.nn as nn
-from transformers import AutoModel
+from transformers import AutoConfig, AutoModel, PretrainedConfig
 
 from ..relations import NUM_RELATIONS, SIGNATURE
 
@@ -64,11 +64,16 @@ def linear(n_in: int, n_out: int) -> nn.Module:
 class CrossEncoder(nn.Module):
     """The encoder and the <cls> pooling every model shares."""
 
-    def __init__(self, base_model: str):
+    def __init__(self, base_model: Union[str, PretrainedConfig]):
         super().__init__()
+        # base_model is the pretrained encoder (a name or directory), or only its config
+        # when the weights come from a trained model's state dict (load()).
         # .float(): the checkpoint is stored in fp16, and fp16 DeBERTa-v3 attention
         # overflows; training runs in bf16 autocast instead.
-        self.encoder = AutoModel.from_pretrained(base_model).float()
+        if isinstance(base_model, PretrainedConfig):
+            self.encoder = AutoModel.from_config(base_model).float()
+        else:
+            self.encoder = AutoModel.from_pretrained(base_model).float()
         self.hidden = self.encoder.config.hidden_size
         self.register_buffer("signatures", SIGNATURE_MATRIX.clone(), persistent=False)
 
@@ -181,14 +186,34 @@ ARCHITECTURES = {
 }
 
 
-def build(arch: str, base_model: str) -> CrossEncoder:
+def build(arch: str, base_model: Union[str, PretrainedConfig]) -> CrossEncoder:
     return ARCHITECTURES[arch](base_model)
 
 
+def encoder_config(config: dict) -> Optional[PretrainedConfig]:
+    """The encoder's config stored in a run's config.json ("encoder"), if it is there."""
+    if "encoder" not in config:
+        return None
+    enc = dict(config["encoder"])
+    return AutoConfig.for_model(enc.pop("model_type"), **enc)
+
+
+def load_weights(run_dir) -> dict:
+    """The state dict of a trained model: model.safetensors (the released models) or
+    model.pt (a run of train.py)."""
+    run_dir = Path(run_dir)
+    if (run_dir / "model.safetensors").exists():
+        from safetensors.torch import load_file
+        return load_file(run_dir / "model.safetensors")
+    return torch.load(run_dir / "model.pt", map_location="cpu")
+
+
 def load(run_dir, base_model: str) -> tuple[CrossEncoder, dict]:
-    """A trained model from its run directory (config.json, model.pt)."""
+    """A trained model from its run directory (config.json, model.safetensors or
+    model.pt). If config.json carries the encoder's config, the pretrained encoder is
+    not needed (its weights come from the state dict anyway)."""
     run_dir = Path(run_dir)
     config = json.loads((run_dir / "config.json").read_text())
-    model = build(config["arch"], base_model)
-    model.load_state_dict(torch.load(run_dir / "model.pt", map_location="cpu"))
+    model = build(config["arch"], encoder_config(config) or base_model)
+    model.load_state_dict(load_weights(run_dir))
     return model, config

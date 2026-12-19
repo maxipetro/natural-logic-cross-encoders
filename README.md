@@ -4,6 +4,29 @@ Code, data and experiments of the paper *Cross Encoders for Natural Logic: Data 
 Models*. A cross-encoder (DeBERTa-v3-large) classifies an ordered sentence pair
 (A, B) into the seven relations of MacCartney and Manning's natural logic.
 
+## Models and data
+
+| on Hugging Face | what it is | license |
+|---|---|---|
+| [maxipetro/deberta-v3-large-natural-logic](https://huggingface.co/maxipetro/deberta-v3-large-natural-logic) | the released model: dual head, Set+LLM 0.3, drop (3 seeds) | MIT |
+| [maxipetro/deberta-v3-large-natural-logic-philosophy](https://huggingface.co/maxipetro/deberta-v3-large-natural-logic-philosophy) | its finetune on philosophical theses (3 seeds) | MIT |
+| [maxipetro/natural-logic-corpus](https://huggingface.co/datasets/maxipetro/natural-logic-corpus) | the seven-way corpus (train / dev / test) | CC BY-NC-SA 4.0 |
+| [maxipetro/natural-logic-philosophy](https://huggingface.co/datasets/maxipetro/natural-logic-philosophy) | the philosophy corpus and the two hand-checked test sets | CC BY 4.0 |
+
+```bash
+pip install git+https://github.com/maxipetro/natural-logic-cross-encoders
+```
+
+```python
+from natural_logic.classify import Classifier
+clf = Classifier("maxipetro/deberta-v3-large-natural-logic")   # "…/seed42" for seed 42
+clf(["A man is sitting."], ["A man is not sitting."])
+# [{"relation": "negation", "probabilities": {"equivalence": ..., ...}}]
+```
+
+The data steps below rebuild both corpora from the raw datasets, row for row. The code
+is Apache 2.0.
+
 | index | relation | A and B ... | primitives (fwd, rev, exc, exh) |
 |---|---|---|---|
 | 0 | equivalence | entail each other | 1 1 0 0 |
@@ -58,6 +81,8 @@ natural_logic/
     metrics.py          F1, set accuracy, three-way accuracy, calibration
   report.py           every number of the paper -> results/numbers.tex
 
+release/              the Hugging Face release: cards, export (model.pt -> safetensors), upload
+
 prompts/              the LLM prompts, exactly as used
 data/
   wordnet_lexicon.json  the WordNet extraction (natural_logic.data.lexicon build-cache)
@@ -84,13 +109,14 @@ believe holds, and it must be in the set).
 ```bash
 python -m natural_logic.train --train train.jsonl --dev dev.jsonl --out runs/mine \
     [--arch dual-head] [--label-weight 0.3] [--hard-labels] [--init-from runs/other]
-python -m natural_logic.classify runs/mine pairs.jsonl > predictions.jsonl
+python -m natural_logic.classify runs/mine pairs.jsonl > predictions.jsonl   # or a hub model
 ```
 
 Rows with a `relation_set` are trained with the set loss plus `--label-weight` times
 the cross-entropy on `relation` (`--hard-labels` uses `relation` alone). Everything else
 is the paper's setup (below). `--init-from` continues from a trained model of the same
-architecture, as the philosophy finetune does. From Python:
+architecture (a run directory or a hub model such as
+`maxipetro/deberta-v3-large-natural-logic`), as the philosophy finetune does. From Python:
 
 ```python
 from natural_logic.classify import Classifier
@@ -151,3 +177,14 @@ any API call. The paper reads its numbers from `results/numbers.tex`
 - **Training.** AdamW, learning rate 1e-5 (heads x3), batch 64, 3 epochs, 10% warm-up,
   96 tokens, classes sampled uniformly, every pair swapped to its converse with
   probability 1/2; the checkpoint is the best epoch on dev read like train.
+
+## Citation
+
+```bibtex
+@misc{petrowitsch2026crossencoders,
+  title         = {Cross Encoders for Natural Logic: Data and Models},
+  author        = {Petrowitsch, Maximilian and Bourget, David and Kapulkin, Chris},
+  year          = {2026},
+  note          = {arXiv preprint}
+}
+```
